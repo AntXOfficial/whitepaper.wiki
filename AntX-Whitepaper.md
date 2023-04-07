@@ -1,7 +1,7 @@
 # AntX Whitepaper Version 1.0
 
 
-## AntX Layer 2:
+## AntX Chain:
 Building an Ecosystem with the Philosophy of Ants
 
 ## * Introduction
